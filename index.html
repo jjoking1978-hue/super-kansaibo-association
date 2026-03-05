@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>Super Kansaibo Association</title>
+
+<style>
+body{
+font-family:Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:#111;
+color:white;
+padding:20px;
+}
+
+nav{
+display:flex;
+gap:20px;
+}
+
+.container{
+padding:40px;
+}
+
+.lang{
+position:absolute;
+right:20px;
+top:20px;
+}
+
+button{
+padding:8px 14px;
+border:none;
+cursor:pointer;
+}
+
+.hero{
+background:white;
+padding:60px;
+text-align:center;
+margin-top:20px;
+border-radius:10px;
+}
+
+.section{
+background:white;
+margin-top:20px;
+padding:30px;
+border-radius:10px;
+}
+</style>
+
+<script>
+function setLang(lang){
+document.querySelectorAll("[data-ja]").forEach(el=>{
+el.innerText=el.dataset[lang];
+});
+}
+</script>
+
+</head>
+
+<body onload="setLang('ja')">
+
+<header>
+<nav>
+<div data-ja="スーパー幹細胞協会" data-en="Super Kansaibo Association"></div>
+</nav>
+
+<div class="lang">
+<button onclick="setLang('ja')">JP</button>
+<button onclick="setLang('en')">EN</button>
+</div>
+
+</header>
+
+<div class="container">
+
+<div class="hero">
+<h1 data-ja="スーパー幹細胞協会公式サイト"
+data-en="Official Website of Super Kansaibo Association"></h1>
+
+<p data-ja="再生美容・幹細胞技術の普及と発展を目的とした協会です"
+data-en="An association promoting regenerative beauty and stem cell technology"></p>
+</div>
+
+<div class="section">
+<h2 data-ja="協会について" data-en="About Association"></h2>
+
+<p data-ja="スーパー幹細胞協会は再生医療・美容技術の普及を目的として設立されました。"
+data-en="The association was established to promote regenerative medicine and beauty technology."></p>
+</div>
+
+<div class="section">
+<h2 data-ja="セミナー" data-en="Seminar"></h2>
+
+<p data-ja="医師・サロン向け教育セミナーを開催しています。"
+data-en="We organize educational seminars for doctors and salons."></p>
+</div>
+
+<div class="section">
+<h2 data-ja="お問い合わせ" data-en="Contact"></h2>
+
+<p>Email : info@superkansaibo.jp</p>
+</div>
+
+</div>
+
+</body>
+</html>
